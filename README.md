@@ -23,3 +23,7 @@ Start a new Claude session afterwards.
 > Make me a cartoon treasure chest, about 40 cm wide, for Unity.
 
 Attach a reference picture for the closest match.
+
+## License
+
+[MIT](LICENSE)
